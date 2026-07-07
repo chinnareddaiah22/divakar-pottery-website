@@ -1,0 +1,12 @@
+window.APP_CONFIG = {
+  SUPABASE_URL: "https://kksjjmlribabntmasnir.supabase.co",
+
+  SUPABASE_ANON_KEY: "sb_publishable_-DAM0Wgt_Oc62FG-wqKYFQ_zCLyLAAM",
+
+  WHATSAPP_NUMBER: "918073208192",
+
+  WORKSHOP_LAT: 14.0699216,
+  WORKSHOP_LNG: 78.8236672,
+
+  DELIVERY_RADIUS_KM: 30
+};

@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Divakar Pot Maker — handmade terracotta pottery with custom name engraving and delivery within 30 km.">
+  <title>Divakar Pot Maker</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div class="topbar">Handmade terracotta pottery • Delivery available within 30 km</div>
+
+  <header class="nav">
+    <div class="nav-inner">
+      <a class="brand" href="#home">
+        <span class="logo">✺</span>
+        <span>Divakar<small>POT MAKER</small></span>
+      </a>
+      <nav class="nav-links">
+        <a href="#products">Products</a>
+        <a href="#customize">Customize</a>
+        <a href="#delivery">Delivery</a>
+        <a href="#contact">Contact</a>
+        <a href="#owner">Owner</a>
+        <button class="cart-btn" id="openCartBtn">🛍 Cart <span id="cartCount">0</span></button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <span class="badge">✦ Custom names engraved by hand</span>
+          <h1>Traditional clay pots, <span>made personally for you.</span></h1>
+          <p>Choose your pot, enter your name, and receive a handcrafted customized product made by Divakar Pot Maker.</p>
+          <div class="hero-actions">
+            <a class="primary" href="#products">Shop Products</a>
+            <a class="secondary" href="#customize">Customize a Pot</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img src="assets/gift-set.png" alt="Customized terracotta collection">
+          <div class="hero-float">
+            <span><strong>Personalized Pottery</strong><small>Your name • Your style • Your pot</small></span>
+            <b>Handmade</b>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="products">
+      <div class="section-head">
+        <div>
+          <h2>Featured Products</h2>
+          <p>Prices and stock are loaded live from the database.</p>
+        </div>
+        <div class="filters" id="filters">
+          <button class="filter-btn active" data-category="All">All</button>
+          <button class="filter-btn" data-category="Water Pots">Water Pots</button>
+          <button class="filter-btn" data-category="Cooking">Cooking</button>
+          <button class="filter-btn" data-category="Decor">Decor</button>
+          <button class="filter-btn" data-category="Serveware">Serveware</button>
+          <button class="filter-btn" data-category="Custom">Custom</button>
+        </div>
+      </div>
+      <div class="status-box" id="productStatus">Loading products…</div>
+      <div class="products" id="productGrid"></div>
+    </section>
+
+    <section class="custom-section" id="customize">
+      <div class="custom-box">
+        <div>
+          <span class="badge">Special website feature</span>
+          <h2>Customize your pot with any name</h2>
+          <p>Select a product, type the required name in WhatsApp, and confirm the design, price and delivery location.</p>
+          <div class="steps">
+            <div class="step"><b>1</b><span>Select a pot or gift set</span></div>
+            <div class="step"><b>2</b><span>Enter the custom name and design choice</span></div>
+            <div class="step"><b>3</b><span>Confirm order and delivery location</span></div>
+          </div>
+          <button class="primary" id="customOrderBtn">Start Custom Order</button>
+        </div>
+        <img src="assets/pot-with-stand.png" alt="Customized name pot">
+      </div>
+    </section>
+
+    <section class="section" id="delivery">
+      <div class="section-head">
+        <div>
+          <h2>Delivery & Workshop Location</h2>
+          <p>Standard delivery is available within 30 km of the pottery workshop.</p>
+        </div>
+      </div>
+      <div class="delivery-grid">
+        <div class="info-card">
+          <h3>Check delivery availability</h3>
+          <p>Allow location access to calculate the approximate straight-line distance from your location.</p>
+          <div class="location-actions">
+            <button class="primary" id="checkDeliveryBtn">Use My Location</button>
+            <a class="secondary" target="_blank" rel="noopener" href="https://www.google.com/maps?q=14.0699216,78.8236672">Open Google Maps</a>
+          </div>
+          <div class="distance-result" id="distanceResult">Workshop: 14.0699216, 78.8236672</div>
+          <p><strong>Note:</strong> Final road distance and delivery charge are confirmed through WhatsApp.</p>
+        </div>
+        <div class="info-card">
+          <iframe class="map-frame" loading="lazy" allowfullscreen
+            src="https://www.google.com/maps?q=14.0699216,78.8236672&z=15&output=embed"
+            title="Divakar Pot Maker workshop location"></iframe>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="section-head">
+        <div><h2>Contact Divakar Pot Maker</h2><p>Call, WhatsApp, Instagram or visit the workshop.</p></div>
+      </div>
+      <div class="contact-grid">
+        <div class="contact-card"><div class="contact-icon">📞</div><b>Call</b><a href="tel:+918073208192">+91 80732 08192</a></div>
+        <div class="contact-card"><div class="contact-icon">💬</div><b>WhatsApp</b><a target="_blank" rel="noopener" href="https://wa.me/918073208192?text=Hello%20Divakar%20Pot%20Maker">Start conversation</a></div>
+        <div class="contact-card"><div class="contact-icon">📷</div><b>Instagram</b><a target="_blank" rel="noopener" href="https://www.instagram.com/divakar_pot_maker/">@divakar_pot_maker</a></div>
+      </div>
+    </section>
+
+    <section class="section" id="owner">
+      <div class="section-head">
+        <div>
+          <h2>Owner Dashboard</h2>
+          <p>Securely log in to change prices and stock status in the database.</p>
+        </div>
+      </div>
+      <div class="owner-box">
+        <div class="owner-login" id="ownerLoginBox">
+          <input id="ownerEmail" type="email" placeholder="Owner email">
+          <input id="ownerPassword" type="password" placeholder="Password">
+          <button class="primary" id="ownerLoginBtn">Login</button>
+        </div>
+        <div class="owner-panel" id="ownerPanel">
+          <div class="owner-panel-head">
+            <strong id="ownerIdentity">Owner</strong>
+            <button class="secondary" id="ownerLogoutBtn">Logout</button>
+          </div>
+          <div id="productEditor"></div>
+          <p class="owner-note">Saving a row updates Supabase immediately and all customers see the new price and stock.</p>
+        </div>
+        <div class="status-box" id="ownerStatus"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <h3>Divakar Pot Maker</h3>
+    <p><a href="tel:+918073208192">Call: +91 80732 08192</a> • <a href="https://wa.me/918073208192">WhatsApp</a> • <a href="https://www.instagram.com/divakar_pot_maker/" target="_blank" rel="noopener">Instagram</a></p>
+    <p><a href="https://www.google.com/maps?q=14.0699216,78.8236672" target="_blank" rel="noopener">Workshop location</a> • Delivery within 30 km</p>
+  </footer>
+
+  <div class="mobile-bar">
+    <a href="#home">⌂<br>Home</a>
+    <a href="#products">◫<br>Products</a>
+    <a href="#delivery">⌖<br>Delivery</a>
+    <a href="#contact">☎<br>Contact</a>
+  </div>
+
+  <div class="cart-overlay" id="cartOverlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart">
+    <div class="cart-head">
+      <h3>Your Cart</h3>
+      <button class="close-cart" id="closeCartBtn" aria-label="Close cart">×</button>
+    </div>
+    <div class="cart-items" id="cartItems"></div>
+    <div class="cart-summary">
+      <div class="summary-row"><span>Total items</span><strong id="cartTotalItems">0</strong></div>
+      <div class="summary-row"><span>Total amount</span><strong id="cartTotalAmount">₹0</strong></div>
+      <button class="checkout-btn" id="checkoutBtn">Order on WhatsApp</button>
+      <button class="clear-btn" id="clearCartBtn">Clear Cart</button>
+    </div>
+  </aside>
+
+  <div class="toast" id="toast"></div>
+
+  <script src="https://unpkg.com/@supabase/supabase-js@2"></script>
+  <script src="js/config.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
